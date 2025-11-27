@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python compiled
+__pycache__/
+*.pyc
+
+# Data and models
+data/
+datasets/
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
